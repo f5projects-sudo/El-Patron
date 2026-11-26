@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>El Patrón — Bar &amp; Restaurant Mexicano · Reading, PA</title>
+  <meta name="description" content="El Patrón: cocina mexicana auténtica, cantaritos y música en vivo en el centro de Reading, PA. 801 Walnut St. Abierto todos los días de 10 am a 2 am.">
+  <meta name="theme-color" content="#0b0a09">
+  <meta property="og:title" content="El Patrón — La casa de las bandas en Reading">
+  <meta property="og:description" content="Cocina mexicana auténtica, cantaritos y música en vivo. 801 Walnut St, Reading, PA.">
+  <meta property="og:type" content="restaurant">
+  <meta property="og:image" content="img/xl/hero.jpg">
+  <link rel="icon" type="image/png" href="img/logo.png">
+  <link rel="preload" as="image" href="img/xl/hero.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=21">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "El Patrón",
+    "image": "img/xl/hero.jpg",
+    "servesCuisine": "Mexicana",
+    "telephone": "+1-610-375-3605",
+    "address": { "@type": "PostalAddress", "streetAddress": "801 Walnut St", "addressLocality": "Reading", "addressRegion": "PA", "postalCode": "19601", "addressCountry": "US" },
+    "geo": { "@type": "GeoCoordinates", "latitude": 40.3384656, "longitude": -75.9217437 },
+    "openingHours": "Mo-Su 10:00-02:00",
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.4", "reviewCount": "58" },
+    "sameAs": ["https://www.instagram.com/elpatrondelmex/", "https://www.facebook.com/profile.php?id=61554307023832"]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ============ PRELOADER ============ -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__center">
+      <img class="loader__logo" src="img/logo.png" alt="" width="64" height="64">
+      <p class="loader__word"><span class="split">El Patrón</span></p>
+      <p class="loader__sub">Bar &amp; Restaurant · Reading, PA</p>
+      <div class="loader__bar"><i id="loaderBar"></i></div>
+    </div>
+    <p class="loader__tag">La casa de las bandas</p>
+    <div class="loader__count"><span id="loaderNum">0</span>%</div>
+  </div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a href="#inicio" class="nav__brand" aria-label="El Patrón — inicio">
+      <img src="img/logo.png" alt="" width="44" height="44">
+      <span>El Patrón</span>
+    </a>
+    <div class="nav__right">
+      <a href="tel:+16103753605" class="nav__call">Llamar</a>
+      <button class="nav__menu" id="menuBtn" aria-expanded="false" aria-controls="overlay">
+        <span class="nav__menu-label">Menú</span>
+        <span class="nav__burger" aria-hidden="true"><i></i><i></i></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ MENU OVERLAY ============ -->
+  <div class="overlay" id="overlay" aria-hidden="true">
+    <div class="overlay__bg"></div>
+    <nav class="overlay__nav" aria-label="Principal">
+      <a href="#inicio"><small>01</small><span>Inicio</span></a>
+      <a href="#carta"><small>02</small><span>La carta</span></a>
+      <a href="#jueves"><small>03</small><span>Jueves de tacos</span></a>
+      <a href="#eventos"><small>04</small><span>Eventos</span></a>
+      <a href="#galeria"><small>05</small><span>Galería</span></a>
+      <a href="#visitanos"><small>06</small><span>Visítanos</span></a>
+    </nav>
+    <div class="overlay__info">
+      <p>801 Walnut St<br>Reading, PA 19601</p>
+      <p><a href="tel:+16103753605">(610) 375-3605</a></p>
+      <p>Lunes a domingo<br>10:00 am – 2:00 am</p>
+      <p class="overlay__social">
+        <a href="https://www.instagram.com/elpatrondelmex/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/profile.php?id=61554307023832" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://wa.me/message/3IKBCGAG6FKKN1" target="_blank" rel="noopener">WhatsApp</a>
+      </p>
+    </div>
+  </div>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <div class="hero__media">
+        <img src="img/xl/hero.jpg" alt="Barra de El Patrón con su letrero de neón y sombreros de charro">
+      </div>
+      <div class="hero__veil" aria-hidden="true"></div>
+      <div class="hero__meta">
+        <span>Bar &amp; Restaurant</span>
+        <span>801 Walnut St · Reading, PA</span>
+      </div>
+      <h1 class="hero__title" aria-label="El Patrón">
+        <span class="split" aria-hidden="true">El Patrón</span>
+      </h1>
+      <div class="hero__foot">
+        <p class="hero__tag"><em>La casa de las bandas</em> en Reading — cocina mexicana, cantaritos y música en vivo hasta las 2 am.</p>
+        <a href="#manifiesto" class="hero__scroll" aria-label="Bajar">
+          <span>Desliza</span><i></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ MANIFIESTO ============ -->
+    <section class="manifesto" id="manifiesto">
+      <p class="manifesto__kicker">( Nuestra casa )</p>
+      <p class="manifesto__text" data-words>Aquí se come como en casa, se brinda como en fiesta y se baila hasta que se apagan las luces. <em>Cocina mexicana de verdad,</em> bandas en vivo y el mejor ambiente del centro de Reading.</p>
+    </section>
+
+    <!-- ============ ZOOM ============ -->
+    <section class="zoom" id="nosotros">
+      <div class="zoom__stage">
+        <div class="zoom__frame">
+          <img src="img/xl/bar.jpg" alt="Barra iluminada de El Patrón">
+        </div>
+        <h2 class="zoom__words" aria-label="Comida, música y fiesta">
+          <span class="zoom__w zoom__w--l">Comida</span>
+          <span class="zoom__w zoom__w--c"><em>música</em></span>
+          <span class="zoom__w zoom__w--r">Fiesta</span>
+        </h2>
+        <div class="zoom__caption">
+          <p>Abierto los 7 días · 10 am – 2 am</p>
+          <p>Billar · Karaoke · Bandas en vivo</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CARTA (scroll horizontal) ============ -->
+    <section class="carta" id="carta">
+      <div class="carta__pin">
+        <div class="carta__track" id="cartaTrack">
+          <div class="carta__intro">
+            <p class="kicker">( La carta )</p>
+            <h2 class="carta__title">Favoritos<br><em>de la casa</em></h2>
+            <p class="carta__note">Recetas de casa, porciones generosas y bebidas bien frías. Desliza para ver más →</p>
+          </div>
+
+          <article class="dish dish--wide">
+            <div class="dish__img"><img src="img/xl/fajitas.jpg" alt="Fajitas de camarón con arroz y frijoles" loading="lazy"></div>
+            <div class="dish__info"><span>01</span><h3>Fajitas de Camarón</h3><p>Camarones a la plancha, pimientos, cebolla, arroz y frijoles.</p></div>
+          </article>
+
+          <article class="dish dish--tall">
+            <div class="dish__img"><img src="img/xl/cantarito.jpg" alt="Cantarito con Corona" loading="lazy"></div>
+            <div class="dish__info"><span>02</span><h3>Cantaritos</h3><p>Con su Corona volteada, chamoy y tajín.</p></div>
+          </article>
+
+          <article class="dish dish--sq">
+            <div class="dish__img"><img src="img/caldo-mariscos.jpg" alt="Caldo de mariscos" loading="lazy"></div>
+            <div class="dish__info"><span>03</span><h3>Caldo de Mariscos</h3><p>Camarón, mejillones y verduras en caldo rojo.</p></div>
+          </article>
+
+          <article class="dish dish--tall">
+            <div class="dish__img"><img src="img/xl/cubeta.jpg" alt="Cubeta de cervezas y alitas en la mesa de billar" loading="lazy"></div>
+            <div class="dish__info"><span>04</span><h3>Alitas &amp; Cubetazo</h3><p>Alitas con papas y una cubeta bien fría, junto al billar.</p></div>
+          </article>
+
+          <article class="dish dish--sq">
+            <div class="dish__img"><img src="img/tacos.jpg" alt="Tacos con cebolla, cilantro y salsas" loading="lazy"></div>
+            <div class="dish__info"><span>05</span><h3>Tacos</h3><p>Pollo, pastor, adobada, chorizo y campechanos.</p></div>
+          </article>
+
+          <article class="dish dish--wide">
+            <div class="dish__img"><img src="img/xl/shots.jpg" alt="Shots de tequila con limón" loading="lazy"></div>
+            <div class="dish__info"><span>06</span><h3>Tequila &amp; Mezcal</h3><p>Derechos, en coctel o en micheladas de la casa.</p></div>
+          </article>
+
+          <div class="carta__end">
+            <h3>Y mucho más</h3>
+            <ul>
+              <li>Molcajete mixto</li><li>Carne asada</li><li>Torta de bistec</li><li>Enchiladas</li>
+              <li>Quesadillas</li><li>Burritos</li><li>Micheladas</li><li>Margaritas</li>
+            </ul>
+            <a href="https://wa.me/message/3IKBCGAG6FKKN1" target="_blank" rel="noopener" class="btn btn--red">Ordenar por WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ JUEVES DE TACOS ============ -->
+    <section class="jueves" id="jueves">
+      <div class="jueves__marquee" aria-hidden="true">
+        <span>Jueves de tacos ✦ Jueves de tacos ✦ Jueves de tacos ✦ Jueves de tacos ✦</span>
+      </div>
+      <div class="jueves__body">
+        <div class="jueves__img"><img src="img/tacos.jpg" alt="Tacos de El Patrón" loading="lazy"></div>
+        <div class="jueves__deal">
+          <p class="kicker kicker--light">( Cada jueves · 3 pm – 1 am )</p>
+          <p class="jueves__big"><span class="jueves__n" data-count="10">10</span> tacos</p>
+          <p class="jueves__big jueves__big--price">por <span>$</span><span class="jueves__n" data-count="15">15</span></p>
+          <p class="jueves__note">Pollo · Pastor · Adobada · Chorizo · Campechanos. Más tax.</p>
+        </div>
+      </div>
+      <div class="jueves__marquee jueves__marquee--rev" aria-hidden="true">
+        <span>10 tacos × $15 ✦ 10 tacos × $15 ✦ 10 tacos × $15 ✦ 10 tacos × $15 ✦</span>
+      </div>
+    </section>
+
+    <!-- ============ EVENTOS ============ -->
+    <section class="events" id="eventos">
+      <header class="events__head">
+        <p class="kicker">( La casa de las bandas )</p>
+        <h2 class="big-title" data-reveal>Próximos<br><em>bailes</em></h2>
+      </header>
+      <ul class="events__list">
+        <li class="ev" data-img="img/xl/bar.jpg">
+          <span class="ev__date">26.11</span>
+          <span class="ev__name">Los Diamantes de Tierra Caliente</span>
+          <span class="ev__info">Jueves · Gran baile de Thanksgiving · Entrada gratis</span>
+          <a href="https://www.instagram.com/elpatrondelmex/" target="_blank" rel="noopener" class="ev__link" aria-label="Detalles en Instagram">↗</a>
+        </li>
+        <li class="ev" data-img="img/xl/rugar.jpg">
+          <span class="ev__date">29.11</span>
+          <span class="ev__name">Los Rugar</span>
+          <span class="ev__info">Domingo · 9 pm – 2 am · 21+ · Boletos desde $42</span>
+          <a href="tel:+16103753605" class="ev__link" aria-label="Llamar para boletos">↗</a>
+        </li>
+        <li class="ev" data-img="img/xl/hero.jpg">
+          <span class="ev__date">Semanal</span>
+          <span class="ev__name">Noche de Karaoke</span>
+          <span class="ev__info">Agarra el micrófono y canta tus favoritas</span>
+          <a href="https://www.instagram.com/elpatrondelmex/" target="_blank" rel="noopener" class="ev__link" aria-label="Horarios en Instagram">↗</a>
+        </li>
+        <li class="ev" data-img="img/xl/cubeta.jpg">
+          <span class="ev__date">Privado</span>
+          <span class="ev__name">Tu fiesta aquí</span>
+          <span class="ev__info">Cumpleaños, aniversarios y eventos de empresa</span>
+          <a href="https://wa.me/message/3IKBCGAG6FKKN1" target="_blank" rel="noopener" class="ev__link" aria-label="Cotizar por WhatsApp">↗</a>
+        </li>
+      </ul>
+      <div class="ev-follow" id="evFollow" aria-hidden="true"><img alt=""></div>
+    </section>
+
+    <!-- ============ GALERIA ============ -->
+    <section class="gallery" id="galeria">
+      <h2 class="gallery__title" aria-label="Así se vive El Patrón">
+        <span>Así se vive</span>
+        <span><em>El Patrón</em></span>
+      </h2>
+      <div class="gallery__cols">
+        <div class="gcol" data-speed="-12">
+          <img src="img/xl/fachada.jpg" alt="Fachada de El Patrón" loading="lazy">
+          <img src="img/caldo-mariscos.jpg" alt="Caldo de mariscos" loading="lazy">
+          <img src="img/xl/cantarito.jpg" alt="Cantarito" loading="lazy">
+        </div>
+        <div class="gcol gcol--mid" data-speed="10">
+          <img src="img/xl/bar.jpg" alt="Barra con neón" loading="lazy">
+          <img src="img/alitas.jpg" alt="Alitas búfalo" loading="lazy">
+        </div>
+        <div class="gcol" data-speed="-18">
+          <img src="img/tacos.jpg" alt="Tacos" loading="lazy">
+          <img src="img/xl/shots.jpg" alt="Shots de tequila" loading="lazy">
+          <img src="img/xl/fajitas.jpg" alt="Fajitas de camarón" loading="lazy">
+        </div>
+      </div>
+      <a href="https://www.instagram.com/elpatrondelmex/" target="_blank" rel="noopener" class="gallery__ig">Síguenos @elpatrondelmex ↗</a>
+    </section>
+
+    <!-- ============ OPINIONES ============ -->
+    <section class="reviews" id="opiniones">
+      <div class="reviews__top">
+        <div class="reviews__score">
+          <p class="kicker kicker--light">( Opiniones en Google )</p>
+          <span class="reviews__num" data-count="4.4" data-decimals="1">4.4</span>
+          <span class="reviews__stars" aria-label="4.4 de 5 estrellas">★★★★<span>★</span></span>
+          <span class="reviews__src">58 opiniones en Google</span>
+          <ul class="bars" aria-label="Distribución de calificaciones">
+            <li><span>5</span><i><b style="--w: 65.5%"></b></i><em>38</em></li>
+            <li><span>4</span><i><b style="--w: 20.7%"></b></i><em>12</em></li>
+            <li><span>3</span><i><b style="--w: 3.4%"></b></i><em>2</em></li>
+            <li><span>2</span><i><b style="--w: 5.2%"></b></i><em>3</em></li>
+            <li><span>1</span><i><b style="--w: 5.2%"></b></i><em>3</em></li>
+          </ul>
+        </div>
+
+        <div class="feature" id="feature" aria-live="polite">
+          <div class="feature__head">
+            <svg class="feature__g" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.6 12.3c0-.8-.1-1.5-.2-2.3H12v4.3h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2.1-1.9 3.3-4.8 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1.1-3.7 1.1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.2a6.6 6.6 0 0 1 0-4.3V7.1H2.1a11 11 0 0 0 0 9.9z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg>
+            <span>Reseña verificada en Google</span>
+            <span class="feature__count"><span id="featureIdx">01</span> / <span id="featureTotal">06</span></span>
+          </div>
+          <div class="feature__slides">
+            <figure class="feature__slide is-active">
+              <blockquote>“La mejor comida auténtica mexicana del pueblo! Un ambiente familiar y servicio espectacular. Me encantan las micheladas y el molcajete mixto.”</blockquote>
+              <figcaption><span class="feature__avatar">C</span><span><strong>Caroline P.</strong><small>★★★★★ · Comida 5/5 · Servicio 5/5 · Ambiente 5/5</small></span></figcaption>
+            </figure>
+            <figure class="feature__slide">
+              <blockquote>“La mejor comida mexicana de Reading. Las tortas de bistec son deliciosas. Lo mejor de lo mejor. 100% mexicana.”</blockquote>
+              <figcaption><span class="feature__avatar">Y</span><span><strong>Yadira S.</strong><small>★★★★★ · Comida 5/5 · Servicio 5/5 · Ambiente 5/5</small></span></figcaption>
+            </figure>
+            <figure class="feature__slide">
+              <blockquote>“Es un lugar bastante amplio para ir a bailar, divertirse, la mejor música y tienen muy buena comida.”</blockquote>
+              <figcaption><span class="feature__avatar">V</span><span><strong>Vasni R.</strong><small>★★★★★ · Comida 5/5 · Servicio 5/5 · Ambiente 5/5</small></span></figcaption>
+            </figure>
+            <figure class="feature__slide">
+              <blockquote>“Los camareros son geniales… la seguridad es impecable, hace que ir allí sea cómodo y te diviertes los fines de semana.”</blockquote>
+              <figcaption><span class="feature__avatar">N</span><span><strong>Nancy G.</strong><small>★★★★★ · Traducida del inglés por Google</small></span></figcaption>
+            </figure>
+            <figure class="feature__slide">
+              <blockquote>“Buen ambiente, buen servicio y la comida excelente. Muy satisfecho, precio justo.”</blockquote>
+              <figcaption><span class="feature__avatar">O</span><span><strong>Oscar F.</strong><small>★★★★★ · Local Guide</small></span></figcaption>
+            </figure>
+            <figure class="feature__slide">
+              <blockquote>“Un buen sitio para disfrutar y pasarla muy bien. El bartender Mateo siempre está atento… lo recomiendo.”</blockquote>
+              <figcaption><span class="feature__avatar">M</span><span><strong>Macarbi G.</strong><small>★★★★★ · Comida 5/5 · Servicio 5/5 · Ambiente 5/5</small></span></figcaption>
+            </figure>
+          </div>
+          <div class="feature__nav">
+            <div class="feature__progress"><i id="featureBar"></i></div>
+            <button type="button" id="featurePrev" aria-label="Reseña anterior">←</button>
+            <button type="button" id="featureNext" aria-label="Reseña siguiente">→</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="reviews__marquee">
+        <div class="reviews__track" id="reviewsTrack">
+          <blockquote><p>“Muy buen servicio al cliente y buena música, y la música variada. Me gustó mucho.”</p><cite>Flor M. · ★★★★★</cite></blockquote>
+          <blockquote><p>“Buen ambiente, buenos empleados, sitio céntrico y buena comida.”</p><cite>Marlin B. · ★★★★★</cite></blockquote>
+          <blockquote><p>“Muy acogedor, me la paso muy bien ahí.”</p><cite>Sony C. · ★★★★★</cite></blockquote>
+          <blockquote><p>“Las tortas de bistec son deliciosas.”</p><cite>Yadira S. · ★★★★★</cite></blockquote>
+          <blockquote><p>“Cantar me gusta.”</p><cite>Francisco R. · Local Guide · ★★★★★</cite></blockquote>
+        </div>
+      </div>
+      <a href="https://maps.app.goo.gl/wf5e2EKrGKhWeUjCA" target="_blank" rel="noopener" class="reviews__cta">Déjanos tu opinión ↗</a>
+    </section>
+
+    <!-- ============ VISITANOS ============ -->
+    <section class="visit" id="visitanos">
+      <div class="visit__img"><img src="img/xl/fachada.jpg" alt="Fachada de El Patrón en Walnut St" loading="lazy"></div>
+      <div class="visit__content">
+        <p class="kicker kicker--light">( Visítanos )</p>
+        <h2 class="visit__title" data-reveal>801<br>Walnut St.</h2>
+        <dl class="visit__details">
+          <div><dt>Ciudad</dt><dd>Reading, PA 19601</dd></div>
+          <div><dt>Horario</dt><dd>Lun – Dom · 10 am – 2 am</dd></div>
+          <div><dt>Teléfono</dt><dd><a href="tel:+16103753605">(610) 375-3605</a></dd></div>
+        </dl>
+        <div class="visit__actions">
+          <a href="https://maps.app.goo.gl/wf5e2EKrGKhWeUjCA" target="_blank" rel="noopener" class="btn btn--red">Cómo llegar</a>
+          <a href="https://wa.me/message/3IKBCGAG6FKKN1" target="_blank" rel="noopener" class="btn btn--line">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__top">
+      <p>¿Listo para la fiesta?</p>
+      <div class="footer__links">
+        <a href="https://www.instagram.com/elpatrondelmex/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/profile.php?id=61554307023832" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://wa.me/message/3IKBCGAG6FKKN1" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="tel:+16103753605">(610) 375-3605</a>
+      </div>
+    </div>
+    <p class="footer__giant" aria-label="El Patrón"><span class="split" aria-hidden="true">El Patrón</span></p>
+    <div class="footer__bottom">
+      <span>© <span id="year">2026</span> El Patrón · Bar &amp; Restaurant</span>
+      <span>Bebe con responsabilidad · 21+</span>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/message/3IKBCGAG6FKKN1" class="wa" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.5z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-1 .8a5 5 0 0 1-2.8-2.8l.8-1-1-2z"/></svg>
+  </a>
+
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/main.js?v=16"></script>
+</body>
+</html>
